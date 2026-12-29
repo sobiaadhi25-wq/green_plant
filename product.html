@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Greenden</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        .product-image {
+            transition: transform 300ms ease, filter 300ms ease;
+        }
+
+        .product-card:hover .product-image {
+            transform: scale(1.08);
+            filter: brightness(1.12);
+        }
+
+        .product-image-frame {
+            transition: box-shadow 300ms ease;
+        }
+
+        .product-card:hover .product-image-frame {
+            box-shadow: 0 10px 28px rgba(34, 197, 94, 0.35);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <nav class="sticky top-0 z-10 flex items-center justify-between bg-green-100 px-5 py-4 shadow-md">
+        <a href="index.html" class="text-2xl font-semibold uppercase">Greenden</a>
+        <ul class="flex items-center gap-4 text-sm md:gap-8 md:text-base">
+            <li><a class="hover:text-green-700" href="index.html">Home</a></li>
+            <li><a class="font-semibold text-green-800 hover:text-green-700" href="product.html" aria-current="page">Products</a></li>
+            <li><a class="hover:text-green-700" href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="mx-auto max-w-6xl px-5 py-8 md:py-12">
+        <h1 class="mb-5 text-center text-3xl font-bold md:text-4xl">Our Products</h1>
+
+        <label for="product-search" class="sr-only">Search products</label>
+        <input
+            id="product-search"
+            type="search"
+            placeholder="Search for a Product..."
+            class="mb-8 w-full border border-gray-400 px-3 py-3 outline-none focus:border-green-700 focus:ring-1 focus:ring-green-700"
+        >
+
+        <section id="product-list" aria-label="Plant products" class="grid grid-cols-2 gap-x-5 gap-y-8 md:grid-cols-4 md:gap-x-8">
+            <article class="product-card text-center" data-name="Rose Plant">
+                <div class="product-image-frame h-56 overflow-hidden bg-gray-100 md:h-64">
+                    <img src="image/best1.png" alt="Pink rose plant" class="product-image h-full w-full object-contain">
+                </div>
+                <h2 class="mt-3 text-lg font-medium">Rose Plant</h2>
+                <p class="text-gray-700">$20</p>
+            </article>
+
+            <article class="product-card text-center" data-name="Jasmine Plant">
+                <div class="product-image-frame h-56 overflow-hidden bg-gray-100 md:h-64">
+                    <img src="image/best2.png" alt="White jasmine plant" class="product-image h-full w-full object-cover">
+                </div>
+                <h2 class="mt-3 text-lg font-medium">Jasmine Plant</h2>
+                <p class="text-gray-700">$40</p>
+            </article>
+
+            <article class="product-card text-center" data-name="Lily Plant">
+                <div class="product-image-frame h-56 overflow-hidden bg-gray-100 md:h-64">
+                    <img src="image/best3.png" alt="White lily plant" class="product-image h-full w-full object-cover">
+                </div>
+                <h2 class="mt-3 text-lg font-medium">Lily Plant</h2>
+                <p class="text-gray-700">$30</p>
+            </article>
+
+            <article class="product-card text-center" data-name="Spider Plant">
+                <div class="product-image-frame h-56 overflow-hidden bg-gray-100 md:h-64">
+                    <img src="image/best4.png" alt="Spider plant in a pot" class="product-image h-full w-full object-cover">
+                </div>
+                <h2 class="mt-3 text-lg font-medium">Spider Plant</h2>
+                <p class="text-gray-700">$50</p>
+            </article>
+
+            <article class="product-card text-center" data-name="Indoor Plant">
+                <div class="product-image-frame h-56 overflow-hidden bg-gray-100 md:h-64">
+                    <img src="image/81GPp33xf-L.jpg" alt="Green indoor plant" class="product-image h-full w-full object-cover">
+                </div>
+                <h2 class="mt-3 text-lg font-medium">Indoor Plant</h2>
+                <p class="text-gray-700">$35</p>
+            </article>
+
+            <article class="product-card text-center" data-name="Rose Plant Large">
+                <div class="product-image-frame h-56 overflow-hidden bg-gray-100 md:h-64">
+                    <img src="image/best1.png" alt="Pink rose plant" class="product-image h-full w-full object-contain">
+                </div>
+                <h2 class="mt-3 text-lg font-medium">Rose Plant - Large</h2>
+                <p class="text-gray-700">$35</p>
+            </article>
+
+            <article class="product-card text-center" data-name="Jasmine Plant Large">
+                <div class="product-image-frame h-56 overflow-hidden bg-gray-100 md:h-64">
+                    <img src="image/best2.png" alt="White jasmine plant" class="product-image h-full w-full object-cover">
+                </div>
+                <h2 class="mt-3 text-lg font-medium">Jasmine Plant - Large</h2>
+                <p class="text-gray-700">$55</p>
+            </article>
+
+            <article class="product-card text-center" data-name="Lily Plant Large">
+                <div class="product-image-frame h-56 overflow-hidden bg-gray-100 md:h-64">
+                    <img src="image/best3.png" alt="White lily plant" class="product-image h-full w-full object-cover">
+                </div>
+                <h2 class="mt-3 text-lg font-medium">Lily Plant - Large</h2>
+                <p class="text-gray-700">$45</p>
+            </article>
+        </section>
+        <p id="no-results" class="hidden py-10 text-center text-gray-600">No products found.</p>
+    </main>
+
+    <footer class="bg-green-100 px-5 py-8 text-center">
+        <p class="text-xl font-semibold">Greenden</p>
+        <p class="mt-2 text-sm text-gray-700">&copy; 2026 Greenden. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const searchInput = document.getElementById("product-search");
+        const productCards = document.querySelectorAll(".product-card");
+        const noResults = document.getElementById("no-results");
+
+        searchInput.addEventListener("input", () => {
+            const query = searchInput.value.trim().toLowerCase();
+            let visibleProducts = 0;
+
+            productCards.forEach((card) => {
+                const matches = card.dataset.name.toLowerCase().includes(query);
+                card.classList.toggle("hidden", !matches);
+                if (matches) visibleProducts += 1;
+            });
+
+            noResults.classList.toggle("hidden", visibleProducts > 0);
+        });
+    </script>
+</body>
+</html>
